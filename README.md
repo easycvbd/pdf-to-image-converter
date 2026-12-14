@@ -1,48 +1,35 @@
-# 📄 PDF to Image Converter — Easy CV BD | PDF থেকে ছবি কনভার্টার অনলাইন
+# পিডিএফ টু ইমেজ কনভার্টার — PDF to Image Converter Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+PDF-এর কোনো পেজ ছবি হিসেবে পাঠাতে বা শেয়ার করতে হলে Easy CV BD-এর **PDF to Image converter** দিয়ে প্রতিটি পেজ আলাদা **PNG বা JPG** ছবিতে রূপান্তর করা যায় — ফর্ম, সার্টিফিকেট, নোট ও স্লাইডের জন্য মোবাইল থেকেই।
 
-**Convert PDF pages to JPG/PNG images online** with the Easy CV BD tool — for Bangladesh students, job applicants and office work.
+👉 **[PDF থেকে ছবি তৈরি করুন](https://easycvbd.com/tools/pdf-to-image.php)**
 
-**Easy CV BD টুল দিয়ে অনলাইনে PDF পৃষ্ঠা JPG/PNG ছবিতে রূপান্তর করুন** — বাংলাদেশের শিক্ষার্থী, চাকরি প্রার্থী ও অফিস কাজের জন্য।
+## টুলটিতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **সব পেজ একসঙ্গে রূপান্তর** — PDF দিলে প্রতিটি পেজ আলাদা ছবি আকারে তৈরি হয়
+- **PNG ও JPG দুই ফরম্যাট** — দরকার অনুযায়ী format বেছে নেওয়া যায়
+- **পেজ বেছে download** — নির্দিষ্ট পেজ আলাদাভাবে নামানো যায়, আবার সব একসঙ্গে ZIP ফাইলেও
+- **স্বয়ংক্রিয় page info** — পেজ সংখ্যা ও output format সঙ্গে সঙ্গে দেখা যায়
+- **Preview** — download-এর আগে প্রতিটি পেজের ছবি যাচাই করা যায়
 
-## 🔗 Links / লিংক
+## কোথায় কাজে লাগে
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/pdf-to-image.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+আবেদনে PDF-এর বদলে ছবি চাওয়া হলে, WhatsApp-এ ডকুমেন্টের পেজ পাঠাতে, প্রেজেন্টেশনে স্লাইড বসাতে কিংবা পড়াশোনার নোট ছবি আকারে সংরক্ষণে।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে ব্যবহার করবেন
 
-| English | বাংলা |
-|---|---|
-| PDF page to JPG/PNG image | PDF পৃষ্ঠা থেকে JPG/PNG ছবি |
-| Study, job & office documents | পড়াশোনা, চাকরি ও অফিস ডকুমেন্ট |
-| Download-ready images | ডাউনলোড-রেডি ছবি |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. **Choose PDF file** দিয়ে আপনার PDF সিলেক্ট করুন।
+2. Format (PNG/JPG) বেছে preview দেখুন।
+3. নির্দিষ্ট পেজ download করুন অথবা সব পেজ ZIP আকারে নামান।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 📤 Upload your PDF. / PDF আপলোড করুন।
-3. 🖼️ Convert and download images. / রূপান্তর করে ছবি ডাউনলোড করুন।
+**বড় PDF-ও হবে?**
+বহু পেজের PDF-ও রূপান্তর হয়; সব পেজ একসঙ্গে ZIP-এ পাওয়া যায়।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**ছবি থেকে আবার PDF লাগলে?**
+[Image to PDF Converter](https://easycvbd.com/tools/image-to-pdf.php) ব্যবহার করুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`pdf to image converter` · `pdf to jpg bangladesh` · `PDF থেকে ছবি` · `পিডিএফ টু ইমেজ` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| JPG or PNG? | JPG নাকি PNG? | 🖼️ Choose output as tool offers. / টুলের অপশন অনুযায়ী বেছে নিন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — PDF to image, CV ও document tools: [easycvbd.com](https://easycvbd.com/)*
